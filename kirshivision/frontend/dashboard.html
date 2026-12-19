@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Dashboard | KRISHI VISION AI</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container nav-content">
+        <a href="index.html" class="logo">
+            <img src="./asset/logo.png" alt="Logo">
+            <span>KRISHI VISION AI</span>
+        </a>
+        <a href="index.html" class="btn btn-outline">Home</a>
+    </div>
+</header>
+
+<main class="container dashboard">
+
+    <section class="dashboard-welcome">
+        <div>
+            <span class="eyebrow">FARMER CONTROL CENTER</span>
+            <h1>Welcome to Your Farm Dashboard</h1>
+            <p>Monitor your crops and get AI-powered plant health insights.</p>
+        </div>
+
+        <a href="scanner.html" class="btn btn-primary">
+            📷 Scan Your Crop
+        </a>
+    </section>
+
+    <section class="dashboard-stats">
+        <article class="stat-card">
+            <span>🌱</span>
+            <h3>2</h3>
+            <p>Supported Crops</p>
+        </article>
+
+        <article class="stat-card">
+            <span>🔬</span>
+            <h3>13</h3>
+            <p>Disease Classes</p>
+        </article>
+
+        <article class="stat-card">
+            <span>📷</span>
+            <h3 id="scanCount">0</h3>
+            <p>Images Scanned</p>
+        </article>
+    </section>
+
+    <section class="dashboard-section">
+        <div class="dashboard-heading">
+            <div>
+                <span class="eyebrow">CROP MONITORING</span>
+                <h2>Your Supported Crops</h2>
+            </div>
+        </div>
+
+        <div class="crop-grid">
+            <article class="dashboard-crop-card">
+                <img src="./asset/tomato.png" alt="Tomato">
+                <div>
+                    <h3>Tomato</h3>
+                    <p>AI disease screening for tomato leaves.</p>
+                    <a href="scanner.html">Scan tomato →</a>
+                </div>
+            </article>
+
+            <article class="dashboard-crop-card">
+                <img src="./asset/potato.png" alt="Potato">
+                <div>
+                    <h3>Potato</h3>
+                    <p>AI disease screening for potato leaves.</p>
+                    <a href="scanner.html">Scan potato →</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="dashboard-section">
+        <div class="dashboard-heading">
+            <div>
+                <span class="eyebrow">YOUR ACTIVITY</span>
+                <h2>Recent Scans</h2>
+            </div>
+        </div>
+
+        <div class="history-card">
+            <div id="scanHistory">
+                <p>No scans yet. Upload your first leaf image to get started.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="dashboard-doctor">
+        <div>
+            <span class="eyebrow">NEED AGRICULTURAL GUIDANCE?</span>
+            <h2>Ask AI Plant Doctor</h2>
+            <p>Get educational information about crop diseases and safe crop management.</p>
+        </div>
+
+        <a href="doctor.html" class="btn btn-primary">
+            Open Plant Doctor →
+        </a>
+    </section>
+
+    <p class="dashboard-disclaimer">
+        AI predictions are preliminary screening results, not confirmed diagnoses.
+        Consult a local agricultural expert before making treatment decisions.
+    </p>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 KRISHI VISION AI | Smart Agriculture for Everyone</p>
+    </div>
+</footer>
+
+<script src="./js/dashboard.js"></script>
+</body>
+</html>
