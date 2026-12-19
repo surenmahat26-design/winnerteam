@@ -110,11 +110,6 @@ The predictions should not replace professional agricultural advice. Farmers sho
 
 We aim to improve the model's accuracy and reliability in future versions.
 
-##  Our Mission
-
-Our mission is to use artificial intelligence and technology to support Nepalese farmers, reduce crop losses, and make plant disease identification more accessible.
-
-**Technology for Farmers. Intelligence for Agriculture. A Healthier Future.**
 
 ---
 
@@ -124,7 +119,4 @@ Our mission is to use artificial intelligence and technology to support Nepalese
 
 **Event:** CATALYST Hackathon 2026
 
-**Team:** Winner Team
-
-**Developed in Nepal 🇳🇵**
 
