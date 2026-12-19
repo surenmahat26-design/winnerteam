@@ -1,0 +1,183 @@
+
+/* KRISHI VISION AI - DASHBOARD */
+
+.dashboard {
+    padding-top: 45px;
+    padding-bottom: 70px;
+}
+
+.dashboard-welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 38px;
+    border-radius: 22px;
+    background: linear-gradient(120deg, #e7f6e9, #f5fbf5);
+    border: 1px solid #d9ebdc;
+}
+
+.dashboard-welcome h1 {
+    color: #174b2c;
+    font-size: clamp(27px, 4vw, 40px);
+    margin: 12px 0;
+}
+
+.dashboard-welcome p {
+    color: #647468;
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 30px 0 55px;
+}
+
+.stat-card {
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e4eee5;
+    border-radius: 17px;
+    box-shadow: 0 5px 20px rgba(0, 60, 20, 0.04);
+}
+
+.stat-card span {
+    font-size: 27px;
+}
+
+.stat-card h3 {
+    color: #174b2c;
+    font-size: 32px;
+    margin: 12px 0 4px;
+}
+
+.stat-card p {
+    color: #68776b;
+    font-size: 14px;
+}
+
+.dashboard-section {
+    margin-bottom: 50px;
+}
+
+.dashboard-heading {
+    margin-bottom: 22px;
+}
+
+.dashboard-heading h2 {
+    color: #174b2c;
+    font-size: 27px;
+    margin-top: 8px;
+}
+
+.crop-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.dashboard-crop-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e5eee6;
+    border-radius: 18px;
+}
+
+.dashboard-crop-card img {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.dashboard-crop-card h3 {
+    color: #174b2c;
+    margin-bottom: 8px;
+}
+
+.dashboard-crop-card p {
+    color: #69776d;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.dashboard-crop-card a {
+    color: #278348;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.history-card {
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #e5eee6;
+    border-radius: 16px;
+    color: #69776d;
+}
+
+.dashboard-doctor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 32px;
+    background: #174b2c;
+    border-radius: 20px;
+    color: #ffffff;
+}
+
+.dashboard-doctor h2 {
+    margin: 10px 0;
+}
+
+.dashboard-doctor p {
+    color: #d4e8d8;
+    font-size: 14px;
+}
+
+.dashboard-doctor .eyebrow {
+    color: #a9d9b4;
+}
+
+.dashboard-disclaimer {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 13px;
+    color: #78847b;
+}
+
+@media (max-width: 750px) {
+    .dashboard-welcome,
+    .dashboard-doctor {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .crop-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 450px) {
+    .dashboard-crop-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dashboard-crop-card img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .dashboard-welcome {
+        padding: 24px;
+    }
+}
